@@ -1,63 +1,52 @@
 # SEO Consultant in Bangladesh — Md. Mahbubur Rahman
 
-I am Md. Mahbubur Rahman, an SEO consultant based in Kishoreganj, Bangladesh. I help businesses grow online with honest, data-driven SEO and digital marketing.
+I am Md. Mahbubur Rahman, an SEO consultant based in Kishoreganj, Bangladesh, with **5+ years of experience**. Marketplace track record: **63 sales, rated 4.8/5**. I help businesses grow online with honest, data-driven SEO and digital marketing.
 
-This repository is a public overview of my services, my working process, and how to contact me. It is documentation, not a code project, and it contains no invented case studies, rankings, traffic numbers, or client results.
+This repository is a public overview of my services, pricing, process, and contact details. It is documentation, not a code project, and it contains no invented case studies, rankings, traffic numbers, or client results. **No guaranteed rankings, no overnight results, no fake numbers.**
 
-**Website:** [immahbubur.com](https://immahbubur.com)
+**Website:** [immahbubur.com](https://immahbubur.com) · **Email:** admin@immahbubur.com
+
+## Start here
+
+- [SERVICES.md](SERVICES.md) — what I offer
+- [PRICING.md](PRICING.md) — one-time $35/$65/$95 and monthly $100/$200/$300 packages
+- [PROCESS.md](PROCESS.md) — how I work, step by step
+- [FAQ.md](FAQ.md) — honest answers, including why rankings are never guaranteed
 
 ## Services
 
-### SEO audits
-A clear review of your website's search visibility: what is working, what is holding you back, and which fixes should come first, explained in plain language.
+- **SEO audits** — technical, on-page, and content issues with a prioritized fix list
+- **SEO strategy** — a realistic plan around your goals, market, and customer searches
+- **Keyword research** — terms grouped by intent, based on real demand
+- **On-page SEO** — titles, headings, internal links, and content structure
+- **Technical SEO** — crawlability, indexing, site structure, page experience
+- **Content strategy for search** — helpful content answering real customer questions
+- **Local SEO** — for businesses in Kishoreganj and across Bangladesh
+- **Digital marketing and web design support** — turning visitors into inquiries
 
-### SEO strategy
-A realistic plan built around your business goals, your market, and what your customers actually search for — in Bangladesh and beyond.
+## Pricing
 
-### Keyword research
-Finding the search terms your customers use, grouped by intent, so your pages target real demand instead of guesswork.
+| Type | Starter | Growth | Pro |
+| --- | --- | --- | --- |
+| One-time package | $35 | $65 | $95 |
+| Monthly SEO | $100/month | $200/month | $300/month |
 
-### On-page SEO
-Improving page titles, headings, internal links, and content structure so both search engines and visitors understand what each page offers.
+Final scope is confirmed with you before work begins. See [PRICING.md](PRICING.md).
 
-### Technical SEO basics
-Checking crawlability, indexing, site structure, and page experience issues that can limit visibility, with practical recommendations.
+## Process
 
-### Content strategy for search
-Planning helpful content that answers real customer questions, builds trust, and supports your services.
-
-### Local SEO
-Helping local businesses in Kishoreganj and across Bangladesh get found by nearby customers searching for what they offer.
-
-### Digital marketing and web design support
-Aligning your website and marketing so visitors can easily become inquiries and customers.
-
-## How I work
-
-1. **Understand first.** I start with your business, your customers, and your goals before recommending anything.
-2. **Audit and prioritize.** I review your current website and search presence, then focus on the changes that matter most.
-3. **Implement honestly.** I follow search engine guidelines and avoid tactics that risk your website's long-term visibility.
-4. **Measure and improve.** SEO is ongoing. I track progress, explain what the data shows in plain language, and adjust the plan.
-
-## What you can expect
-
-- Straightforward advice, explained clearly
-- Recommendations based on data, not guesswork
-- No guaranteed rankings, no overnight results, and no fake numbers — anyone promising those is not being honest
-- A focus on sustainable, long-term growth for your business
-
-## Who this is for
-
-- Small businesses in Bangladesh that want more visibility in search
-- Local businesses in Kishoreganj that want nearby customers to find them
-- Website owners who want an honest second opinion on their SEO
+1. Understand your business and goals
+2. Audit your current search presence
+3. Prioritize the work with clear scope and price
+4. Implement honestly, following search engine guidelines
+5. Measure, report in plain language, and improve
 
 ## Contact
 
 - Website: [https://immahbubur.com](https://immahbubur.com)
 - Email: admin@immahbubur.com
-- X: [@mahbubrahman721](https://x.com/mahbubrahman721)
+- LinkedIn: [linkedin.com/in/immahbubur](https://www.linkedin.com/in/immahbubur)
+- Facebook: [facebook.com/immahbubur](https://www.facebook.com/immahbubur)
+- X: [x.com/immahbubur](https://x.com/immahbubur)
 - GitHub: [@immahbubur-seo](https://github.com/immahbubur-seo)
 - Location: Kishoreganj, Bangladesh (UTC +06:00)
-
-To discuss SEO or digital marketing for your business, please get in touch through my website: https://immahbubur.com
